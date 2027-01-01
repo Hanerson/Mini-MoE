@@ -1,0 +1,15 @@
+{
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "splits": {
+    "train": {
+      "stories": 10000,
+      "tokens": 8644650,
+      "sha256": "730dbdd7a77d8be2f62059079d3cc4f8a2dd09a72029cf3221d7b4fdedeed0b3"
+    },
+    "validation": {
+      "stories": 500,
+      "tokens": 403920,
+      "sha256": "367c125f5dc39a2cc282b0c5b0bd6b4ced293387d9793932c743bf54d4488023"
+    }
+  }
+}
